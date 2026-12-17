@@ -1,42 +1,15 @@
-# Night Desk
+# Night Desk (WeMakeDevs Night Shift, Dec 17-23 2026)
+Overnight agent team for clinic admin: triage agent sorts booking/request
+items and drafts replies; reporter agent writes the morning report.
+Deadline Dec 23, 2026 7:29pm WAT.
 
-overnight clinic agent team, triage+reporter
+## Run locally
+`npm test` and `npm run demo` (Node >=22.18, no dependencies, no paid model).
 
-Night Desk is a small overnight clinic agent team. The **triage** agent
-scores each incoming patient by urgency and recommends the next action;
-the **reporter** agent turns the triaged queue into a clear shift report
-for the clinician on duty.
-
-> Night Desk supports, and never replaces, clinical judgement. Anyone
-> with emergency symptoms should seek emergency care immediately.
-
-## Run
-
-```sh
-npm test
-npm run demo
-```
-
-No dependencies. Requires Node.js 18 or newer.
-
-## How it works
-
-1. `src/triage.js` — `triagePatient(patient)` returns an urgency level
-   (`emergency`, `urgent`, `routine`, or `self-care`), a numeric score,
-   the reasons behind it, and a recommended next action. Red-flag
-   symptoms (for example chest pain or trouble breathing) always
-   escalate to `emergency`.
-2. `src/reporter.js` — `buildShiftReport(patients)` triages the whole
-   queue, sorts it by urgency, and renders a plain-text handover report
-   with counts per urgency level.
-3. `src/index.js` — a demo night shift with sample patients. Run it
-   with `npm run demo`.
-
-## Layout
-
-```
-src/triage.js     triage agent: urgency scoring and next actions
-src/reporter.js   reporter agent: sorted queue and shift report
-src/index.js      demo entry point
-test/             node:test suite (npm test)
-```
+## Status: local skeleton, logic tested - NOT yet qualified
+Still required for prizes (see checklist): build with Tirion, run agents on
+Omega (@future-agi/omega-core), public GitHub repo created in-window,
+SonarQube Cloud gate passing on main, >=6h unattended run with real log
+(start by Dec 20), demo <=3min with pull-the-plug resume, feedback form.
+Checkpoint/resume logic is implemented and tested locally; the real Omega
+run and its log must not be faked.
