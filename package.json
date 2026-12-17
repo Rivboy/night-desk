@@ -1,4 +1,17 @@
-{"name":"night-desk","version":"0.1.0","private":true,"type":"module",
- "description":"Night Shift: overnight clinic-admin agent team (Tirion-built, Omega-run).",
- "engines":{"node":">=22.18"},
- "scripts":{"test":"node --test","demo":"node src/demo.js"}}
+{
+  "name": "night-desk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Night Shift: overnight clinic-admin agent team (Tirion-built, Omega-run).",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.js",
+    "demo:omega": "node src/omega-demo.js",
+    "long-run": "node src/long-run.js",
+    "demo:pull-plug": "node src/pull-plug-demo.js"
+  }
+}
