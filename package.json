@@ -13,5 +13,8 @@
     "demo:omega": "node src/omega-demo.js",
     "long-run": "node src/long-run.js",
     "demo:pull-plug": "node src/pull-plug-demo.js"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.5.0"
   }
 }
